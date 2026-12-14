@@ -1,1 +1,218 @@
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
 
+        @media (max-width: 640px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">QA<span>.</span>Portfolio</div>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section id="about" class="hero">
+            <span class="badge">Quality Assurance &amp; Test Automation Engineer</span>
+            <h1>Building reliable software through structured testing &amp; automation.</h1>
+            <p>
+                Hi, I'm <strong>[Your Name]</strong>. I specialize in end-to-end test automation, API validation, and continuous quality integration—helping engineering teams ship faster with fewer production defects.
+            </p>
+            <div class="cta-group">
+                <a href="#projects" class="btn btn-primary">Explore Test Frameworks</a>
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2 class="section-title">Technical Skills &amp; Tooling</h2>
+            <p class="section-subtitle">Core technologies and methodologies used across the software testing lifecycle.</p>
+            
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>UI &amp; E2E Automation</h3>
+                    <ul class="skill-list">
+                        <li>Playwright / Cypress</li>
+                        <li>Selenium WebDriver</li>
+                        <li>Page Object Model (POM)</li>
+                        <li>Cross-Browser Testing</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card">
+                    <h3>API &amp; Backend Testing</h3>
+                    <ul class="skill-list">
+                        <li>REST Assured / Postman</li>
+                        <li>Contract &amp; Schema Validation</li>
+                        <li>SQL &amp; Database Verification</li>
+                        <li>Performance &amp; Load (k6 / JMeter)</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Languages &amp; CI/CD</h3>
+                    <ul class="skill-list">
+                        <li>Python / JavaScript / TypeScript</li>
+                        <li>Java</li>
+                        <li>GitHub Actions / Jenkins</li>
+                        <li>Dockerized Test Runners</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card">
+                    <h3>QA Strategy &amp; Process</h3>
+                    <ul class="skill-list">
+                        <li>Test Plan &amp; Case Design</li>
+                        <li>Exploratory &amp; Regression Testing</li>
+                        <li>Defect Triage &amp; Root Cause</li>
+                        <li>Agile / Scrum Collaboration</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2 class="section-title">Featured QA Projects</h2>
+            <p class="section-subtitle">Sample automation repositories, test plans, and quality engineering case studies.</p>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div>
+                        <div class="project-type">UI Automation Framework</div>
+                        <h3>E-Commerce End-to-End Test Suite</h3>
+                        <p>
+                            Automated critical checkout, authentication, and cart workflows using Page Object Model architecture with parallel execution and HTML reporting.
+                        </p>
+                        <div class="tech-tags">
+                            <span class="tag">Playwright</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">GitHub Actions</span>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="#">GitHub Repo &rarr;</a>
+                        <a href="#">Test Report &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div>
+                        <div class="project-type">API Automation</div>
+                        <h3>RESTful Service Validation Suite</h3>
+                        <p>
+                            Built automated CRUD, authentication token, negative boundary, and JSON schema validation tests integrated into pull-request pipelines.
+                        </p>
+                        <div class="tech-tags">
+                            <span class="tag">REST Assured</span>
+                            <span class="tag">Java</span>
+                            <span class="tag">Postman</span>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="#">GitHub Repo &rarr;</a>
+                        <a href="#">API Docs &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <div>
+                        <div class="project-type">QA Documentation</div>
+                        <h3>Test Strategy &amp; Bug Triage Artifacts</h3>
+                        <p>
+                            Comprehensive sample test plan, risk-based test matrix, traceability matrix, and structured bug reports demonstrating defect isolation.
+                        </p>
+                        <div class="tech-tags">
+                            <span class="tag">Test Plan</span>
+                            <span class="tag">Jira</span>
+                            <span class="tag">SQL</span>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="#">View Artifacts &rarr;</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience">
+            <h2 class="section-title">Experience &amp; Impact</h2>
+            <p class="section-subtitle">Highlights from past quality assurance and testing roles.</p>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-header">
+                        <h3>QA Automation Engineer</h3>
+                        <span class="timeline-date">2024 – Present</span>
+                    </div>
+                    <div class="timeline-company">[Company Name]</div>
+                    <ul>
+                        <li>Reduced manual regression testing cycle time by 65% by automating core smoke and regression suites.</li>
+                        <li>Integrated automated API and UI checks into CI/CD pipelines to catch regressions prior to staging deployment.</li>
+                        <li>Collaborated with developers and product managers during sprint planning to define clear acceptance criteria.</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-header">
+                        <h3>Software Quality Assurance Analyst</h3>
+                        <span class="timeline-date">2022 – 2024</span>
+                    </div>
+                    <div class="timeline-company">[Previous Company Name]</div>
+                    <ul>
+                        <li>Designed and executed functional, integration, and database validation test cases across web applications.</li>
+                        <li>Documented reproducible bug reports with network logs, console traces, and SQL query evidence.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" style="border-bottom: none;">
+            <div class="contact-box">
+                <h2>Let's Connect</h2>
+                <p>
+                    Looking for a QA Engineer to strengthen your test coverage and release confidence? Feel free to reach out or explore my repositories.
+                </p>
+                <div class="cta-group" style="justify-content: center;">
+                    <a href="mailto:your.email@example.com" class="btn btn-primary">Email Me</a>
+                    <a href="https://github.com/hosinbaek" class="btn btn-outline">GitHub Profile</a>
+                    <a href="#" class="btn btn-outline">LinkedIn</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 [Your Name]. Built for GitHub Pages.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
