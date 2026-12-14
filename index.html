@@ -372,19 +372,50 @@
 <body>
 
     <header>
-        <div class="container">
-            <nav>
-                <div class="logo">QA<span>.</span>Portfolio</div>
-                <ul class="nav-links">
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#experience">Experience</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+    <div class="container">
+        <nav class="navbar">
+            <a href="#" class="logo">QA<span>.</span>Portfolio</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<style>
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    .navbar {
+        display: flex;
+        justify-content: space-between; /* Creates equal space between every item */
+        align-items: center;
+        flex-wrap: nowrap;              /* Forces everything onto 1 line */
+        padding: 1rem 0;
+        width: 100%;
+    }
+
+    .navbar a {
+        text-decoration: none;
+        white-space: nowrap;            /* Prevents text inside links from wrapping */
+        color: #333;
+        font-weight: 500;
+    }
+
+    .navbar .logo {
+        font-size: 1.5rem;
+        font-weight: 700;
+    }
+
+    .navbar .logo span {
+        color: #007bff;
+    }
+</style>
 
     <main class="container">
         <!-- Hero Section -->
